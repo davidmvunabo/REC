@@ -99,9 +99,6 @@ rec/
 └── validation.php      # Validation de commande
 ```
 
-## Captures d'écran
-
-*(Ajoutez ici des captures d'écran de l'application)*
 
 ## Licence
 
